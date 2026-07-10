@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+yfinance
+scikit-learn
+faker
+numpy
+python-dotenv
+pytest
+httpx
